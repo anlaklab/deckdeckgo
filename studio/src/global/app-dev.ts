@@ -32,7 +32,7 @@ setupConfig({
 
 setupDeckGoConfig({
   app: {
-    mock: true,
+    mock: false,
     features: ['deck', 'doc']
   },
   deckdeckgo: {
